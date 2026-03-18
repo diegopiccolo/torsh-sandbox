@@ -6,7 +6,7 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme {
-  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-sans: 'Nunito', sans-serif;
 }
 
 @keyframes accordion-down {
@@ -19,13 +19,13 @@
 }
 
 body {
-  font-family: 'DM Sans', system-ui, sans-serif;
+  font-family: 'Nunito', sans-serif;
   background: #EAEFF4;
   margin: 0;
   padding: 0;
 }
 
-h1, h2 { font-family: 'DM Serif Display', serif; }
+h1, h2 { font-family: 'Nunito', sans-serif; font-weight: 700; }
 
 * { -webkit-tap-highlight-color: transparent; }
 
